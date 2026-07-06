@@ -1,0 +1,82 @@
+<section id="reply-tool" class="section reply-tool-section">
+  <div class="section-heading">
+    <p class="eyebrow">First useful tool</p>
+    <h2>Google Review Reply Assistant</h2>
+    <p>
+      This first MVP uses local templates so you can test the workflow immediately.
+      Later, this becomes the first real AI module.
+    </p>
+  </div>
+
+  <div class="tool-layout">
+    <form class="tool-card" id="replyForm">
+      <label for="reviewText">Customer review</label>
+      <textarea
+        id="reviewText"
+        rows="8"
+        placeholder="Paste a Google review here..."
+      ></textarea>
+
+      <div class="form-grid">
+        <div>
+          <label for="reviewRating">Rating</label>
+          <select id="reviewRating">
+            <option value="5">5 stars</option>
+            <option value="4">4 stars</option>
+            <option value="3">3 stars</option>
+            <option value="2">2 stars</option>
+            <option value="1">1 star</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="replyTone">Tone</label>
+          <select id="replyTone">
+            <option value="professional">Professional</option>
+            <option value="friendly">Friendly</option>
+            <option value="warm">Warm</option>
+            <option value="apologetic">Apologetic</option>
+            <option value="short">Short</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="replyLanguage">Language</label>
+          <select id="replyLanguage">
+            <option value="de">German</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="businessType">Business type</label>
+          <input
+            id="businessType"
+            type="text"
+            placeholder="e.g. café, salon, plumber"
+          />
+        </div>
+      </div>
+
+      <button class="button primary full" type="submit">Generate reply</button>
+    </form>
+
+    <div class="result-card">
+      <div class="result-top">
+        <div>
+          <p class="muted">Generated draft</p>
+          <h3 id="resultTitle">Your reply will appear here</h3>
+        </div>
+        <button class="copy-button" id="copyReply" type="button">Copy</button>
+      </div>
+
+      <div class="result-box" id="replyResult">
+        Paste a review and generate a professional response.
+      </div>
+
+      <p class="helper-note">
+        MVP note: this version uses templates. No data is sent anywhere.
+      </p>
+    </div>
+  </div>
+</section>
